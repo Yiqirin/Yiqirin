@@ -1,7 +1,7 @@
 <img src="./assets/banner.png" width="100%" alt="Yiğit Yazgan — Computer & Software Engineer, Product Builder, AI"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C9A84C&center=true&vCenter=true&width=820&lines=Computer+%26+Software+Engineer;Stokta%3A+prototype+to+App+Store+in+9+days;FitPrep%3A+30+screens%2C+~34k+lines+of+TypeScript;Ca-Ching%3A+30%2B+unit+tests%2C+zero+dependencies" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=C9A84C&center=true&vCenter=true&width=820&lines=Computer+%26+Software+Engineer;Stokta%3A+prototype+to+App+Store+in+9+days;FitPrep%3A+30+screens%2C+~34k+lines+of+TypeScript;Cha-Ching%3A+forecasts+your+month-end+balance;Starbound%3A+a+shared+galaxy+for+couples" alt="Typing intro"/>
 </p>
 
 ## 🧭 About Me
@@ -14,12 +14,13 @@
 - 💼 Marketing & content at **İrismo Trading** since Dec 2024
 - 🎮 Game dev and 3D on the side: Unity, Unreal Engine 5, Godot, Blender
 - ✍️ Founder of **[Lore Seekers](https://www.loreseekers.com)**: games, anime and the stories behind them
-- 🤝 Open to **software, AI engineering and product** roles, and freelance work
+- 🤝 Open to **freelance projects** in software, AI engineering and product
 
 ## 📫 Connect With Me
 
 <p>
-  <a href="https://yigityazgan.vercel.app"><img src="https://img.shields.io/badge/Portfolio-C9A84C?style=for-the-badge&logo=vercel&logoColor=160A0D" alt="Portfolio"/></a>
+  <a href="https://yigityazgan.vercel.app"><img src="https://img.shields.io/badge/Interactive%20Portfolio-C9A84C?style=for-the-badge&logo=vercel&logoColor=160A0D" alt="Interactive portfolio"/></a>
+  <a href="https://yigityazgan.vercel.app/klasik/"><img src="https://img.shields.io/badge/Classic%20Portfolio%20(EN%20%2F%20TR)-7C2D3A?style=for-the-badge&logo=vercel&logoColor=C9A84C" alt="Classic portfolio"/></a>
   <a href="https://www.linkedin.com/in/yigityazgan"><img src="https://img.shields.io/badge/LinkedIn-7C2D3A?style=for-the-badge&logo=linkedin&logoColor=C9A84C" alt="LinkedIn"/></a>
   <a href="mailto:yiqirin@gmail.com"><img src="https://img.shields.io/badge/Gmail-7C2D3A?style=for-the-badge&logo=gmail&logoColor=C9A84C" alt="Gmail"/></a>
   <a href="https://www.loreseekers.com"><img src="https://img.shields.io/badge/Lore%20Seekers-7C2D3A?style=for-the-badge&logo=wordpress&logoColor=C9A84C" alt="Lore Seekers"/></a>
@@ -39,7 +40,7 @@
 ### 📦 Stokta
 <img src="https://img.shields.io/badge/In%20App%20Store%20Review-C9A84C?style=flat-square"/> <img src="https://img.shields.io/badge/iOS-160A0D?style=flat-square&logo=apple"/>
 
-Stock & price tracker: paste a product link, get a push when it's back in stock or cheaper. Tested on 20 Turkish stores.
+Stock & price tracker: paste a product link, get a push when it's back in stock or cheaper. Works across 20 Turkish stores.
 
 - ⚡ Prototype → App Store submission in **9 days**, solo
 - 🔒 Crash-safe worker scheduler with `FOR UPDATE SKIP LOCKED`
@@ -70,12 +71,12 @@ Weekly training programs from goal, equipment and experience, plus calorie and m
 <tr>
 <td width="50%" valign="top">
 
-### 💸 Ca-Ching
+### 💸 Cha-Ching
 <img src="https://img.shields.io/badge/Private%20Demo-7C2D3A?style=flat-square"/> <img src="https://img.shields.io/badge/iOS-160A0D?style=flat-square&logo=apple"/>
 
 Personal cash-flow forecasting: month-end and daily balance from income, bills, subscriptions and credit cards.
 
-- ✅ Forecast package with **30+ unit tests**
+- 📈 Forecast engine as a standalone, UI-independent Swift package
 - 🏦 Credit-card statement model based on BDDK & TCMB rules
 - 🔐 **0** third-party libraries, data never leaves the device
 
@@ -101,14 +102,55 @@ Discovery and booking platform for Northern Cyprus: salons, barbers, clinics and
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌌 Starbound
+<img src="https://img.shields.io/badge/In%20Progress-7C2D3A?style=flat-square"/> <img src="https://img.shields.io/badge/iOS-160A0D?style=flat-square&logo=apple"/>
+
+A shared space for two: "each couple's own galaxy." Daily questions, live location, private chat and a shared bucket list in one aurora-themed app.
+
+- 🔥 Daily question and streak that rewards showing up
+- 🗺️ Live map with location sharing
+- 🐱 Shared pixel-art pet, cycle tracker and tarot card
+
+`Mobile` `Realtime` `UI/UX` `Theming`
+
+**[Details →](https://yigityazgan.vercel.app/klasik/#projects)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🔮 Lore Seekers
+<img src="https://img.shields.io/badge/Own%20Brand-C9A84C?style=flat-square"/> <img src="https://img.shields.io/badge/Content-160A0D?style=flat-square&logo=instagram"/>
+
+My own content brand: games, anime, series and the stories behind them. Blog, Instagram and TikTok.
+
+- 📈 **885K** Instagram views in 30 days on two-week-old accounts
+- 🎬 Planning, design, scripts and video editing, all by me
+- 🎨 One consistent design language across every format
+
+`Content` `Video` `Social` `Brand`
+
+**[loreseekers.com →](https://www.loreseekers.com)**
+
+</td>
+</tr>
 </table>
 
 ## 💼 Experience & Client Work
 
 | Where | What |
 |---|---|
-| **İrismo Trading** · Dec 2024 – Present | Marketing Assistant, Head of Content, Social Media Manager. Content, video, influencer and email marketing for İrismo Store, Otofolio and DerdiniPaylaş. Designed and coded **6 HTML email campaigns** (Klaviyo, Mailchimp, Gmail dark-mode support). |
+| **İrismo Trading** · Dec 2024 – Present | Marketing Assistant, Head of Content, Social Media Manager. Content, video, influencer and email marketing for İrismo Store, Otofolio and DerdiniPaylaş. Designed and coded **8 HTML email campaigns** (Klaviyo, Mailchimp, Gmail dark-mode support). |
+| **İrismo Group** · Aug – Sep 2026 | Software Department intern. Mentored one-on-one by experienced engineers while helping grow Booked and bring FitPrep to release. |
 | **AKKA Trading** · Client | Multilingual (TR / EN / RU) corporate website for an international trade and logistics company. **[akka.com.tr →](https://akka.com.tr)** |
+| **Başman Tekstil** · Apr – Dec 2024 | Sales Consultant (Superstep, Calvin Klein): product recommendations, stock management, premium brand sales and in-store visual merchandising. |
+| **Çukurova University, IT** · Aug – Oct 2023 | Intern. Reviewed student registration systems and the university mobile app (map, SOS) from the software side. |
+| **TAB Gıda · Burger King** · Sep 2022 – Apr 2024 | Service Expert: team coordination and customer service in a high-tempo environment. |
+
+**Education:** Near East University, Computer Engineering (2021 – Jan 2027) · Bilfen High School (2016 – 2020)
+**Languages:** Turkish (native), English (B2), learning Russian and Korean
 
 ## 🖥️ whoami
 
